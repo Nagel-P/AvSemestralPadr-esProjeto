@@ -5,7 +5,6 @@ public class App {
     public static void main(String[] args) {
 
         Registro registro = new Registro();
-
         // Registra relatórios existentes
         registro.registrar("diario", new CreatorDiario());
         registro.registrar("semanal", new CreatorSemanal());
